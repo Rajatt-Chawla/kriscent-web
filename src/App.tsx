@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
-  ArrowRight, Bot, Code2, Globe2, Rocket, TrendingUp, Users, Zap, CheckCircle2, 
-  ShieldCheck, Clock, FileText, ChevronDown, MapPin, Building2, Award, Mail, Phone
+  ArrowRight, Bot, TrendingUp, Users, CheckCircle2, 
+  ShieldCheck, Clock, FileText, ChevronDown, MapPin, Award, Mail, Phone
 } from 'lucide-react';
 import { cn } from './lib/utils';
 
